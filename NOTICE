@@ -1,0 +1,30 @@
+Port & Logistics Small Language Models
+Copyright 2026 Sumanth Mandavalli
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+-------------------------------------------------------------------------------
+Third-party components
+-------------------------------------------------------------------------------
+
+Qwen2.5-0.5B-Instruct
+  Copyright 2024 Alibaba Cloud
+  Licensed under the Apache License, Version 2.0 (see licenses/Qwen2.5-LICENSE.txt)
+  https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
+  The LoRA adapters are trained on top of this model, and the published adapter
+  repository includes its tokenizer files. The base model weights are not
+  redistributed here; they are downloaded from the Hugging Face Hub.
+
+-------------------------------------------------------------------------------
+Trademarks
+-------------------------------------------------------------------------------
+
+Incoterms(R) is a registered trademark of the International Chamber of Commerce
+(ICC). This project is not affiliated with or endorsed by the ICC. The knowledge
+base describes the Incoterms 2020 rules in its own words and does not reproduce
+ICC publications. Names of conventions and codes (SOLAS, IMDG, ISPS, etc.) are
+used only to refer to them. All other trademarks belong to their owners.
+
+The training data in this repository is synthetic: it is generated from a
+hand-written knowledge base (slm/data/knowledge_base.py) and contains no text
+copied from third-party publications.

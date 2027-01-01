@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Evaluate a from-scratch checkpoint.
 
   1. held-out text    perplexity and bits per character on pretraining text written with

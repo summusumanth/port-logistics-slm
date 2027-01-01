@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Inference for Qwen2.5-0.5B-Instruct + the port & logistics LoRA adapter.
 
 Uses the local adapter (artifacts/lora_full/adapter) and base model (models/Qwen2.5-0.5B-Instruct) if they exist,

@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Stage 2: supervised instruction finetuning (SFT) of the pretrained from-scratch model.
 
 The loss is computed only on the assistant's answer tokens. With --replay_ratio > 0, chunks of

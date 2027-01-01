@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Chat prompt format used for both LoRA training and LoRA evaluation (must stay identical)."""
 
 import os

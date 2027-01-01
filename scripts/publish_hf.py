@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Publish the dataset and the trained models to the Hugging Face Hub.
 
 Three repos under --owner (default: the logged-in user):
@@ -86,8 +89,16 @@ class Publisher:
         self.api.upload_folder(repo_id=rid, repo_type=kind, folder_path=src, path_in_repo=dest, **patterns)
 
     # ------------------------------------------------------------------------------------------------ parts
+    def legal(self, rid, kind, qwen=False):
+        """LICENSE and NOTICE in every repo; Qwen's license where its tokenizer files are redistributed."""
+        self.put(rid, kind, "LICENSE", (ROOT / "LICENSE").read_bytes())
+        self.put(rid, kind, "NOTICE", (ROOT / "NOTICE").read_bytes())
+        if qwen:
+            self.put(rid, kind, "LICENSE-Qwen2.5.txt", (ROOT / "licenses" / "Qwen2.5-LICENSE.txt").read_bytes())
+
     def dataset(self):
         rid, kind = self.repo("dataset")
+        self.legal(rid, kind)
         # .bin files are tokenized copies of the .txt files; v3a_full is a superseded experiment
         self.folder(
             rid,
@@ -101,6 +112,7 @@ class Publisher:
 
     def lora(self):
         rid, kind = self.repo("lora")
+        self.legal(rid, kind, qwen=True)
         # root: the recommended adapter, trained on all 200 terms
         self.folder(rid, kind, ART / "lora_full" / "adapter", ignore_patterns=["README.md", "adapter_config.json"])
         self.put(rid, kind, "adapter_config.json", ART / "lora_full" / "adapter" / "adapter_config.json")
@@ -121,6 +133,7 @@ class Publisher:
 
     def gpt(self):
         rid, kind = self.repo("gpt")
+        self.legal(rid, kind)
         for v in ("v1", "v2"):
             self.folder(rid, kind, ART / v, v, ignore_patterns=["*_log.json"])
             for log in (ART / v).glob("*_log.json"):

@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Integrity of the hand-written knowledge base and the contrast probes."""
 
 from slm.data.contrasts import CONTRAST_PROBES, contrast_sft

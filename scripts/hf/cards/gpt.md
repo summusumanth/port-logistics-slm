@@ -70,3 +70,9 @@ pretraining text replayed during finetuning, which stopped it forgetting pretrai
 
 A tiny model trained on synthetic text from one knowledge base. It knows the 200 terms it was built on and little
 else.
+
+## License
+
+Apache-2.0. Copyright 2026 Sumanth Mandavalli. See `LICENSE` and `NOTICE`.
+Incoterms® is a registered trademark of the International Chamber of Commerce; this model is not affiliated with or
+endorsed by the ICC.

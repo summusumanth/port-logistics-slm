@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Grading functions shared by the from-scratch and LoRA evaluations.
 
 fact questions        correct if the reference answer appears in the output

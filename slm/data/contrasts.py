@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Contrastive training pairs for concepts the models confuse, and a held-out probe set to measure the fix.
 
 The all-terms LoRA model (v2_full) mixed up closely related answers:

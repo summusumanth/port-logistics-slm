@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Ask Qwen2.5-0.5B-Instruct + the port & logistics LoRA adapter questions.
 
   pip install torch transformers peft accelerate

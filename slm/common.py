@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Small helpers shared by the training and evaluation scripts."""
 
 import contextlib

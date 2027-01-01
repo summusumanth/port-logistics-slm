@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Ask the port & logistics GPT (28M, trained from scratch) questions.
 
 Works from a downloaded copy of the repo, or downloads the files it needs:

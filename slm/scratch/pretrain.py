@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Stage 1: pretrain the small GPT from scratch on the domain corpus (next-token prediction).
 
 The checkpoint with the lowest validation loss is kept. The validation text is written with

@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Small decoder-only transformer (GPT-style) written from scratch in PyTorch."""
 
 import math

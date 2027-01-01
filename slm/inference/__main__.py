@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Ask either model questions from the command line.
 
   python -m slm.inference lora -q "What is demurrage?"          # Qwen2.5-0.5B + LoRA (recommended)

@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """End-to-end inference against the trained models. Skipped when the checkpoints aren't present locally
 (they are not in git; train them or let slm.inference download them). The LoRA test loads a 0.5B model, so it
 only runs with SLM_SLOW_TESTS=1."""

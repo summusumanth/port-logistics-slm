@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Build every dataset from slm/data/knowledge_base.py.
 
 Per version (data/processed/<SLM_RUN>/):

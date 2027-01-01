@@ -62,3 +62,11 @@ eval_qa = load_dataset("{owner}/port-logistics-qa", "eval_qa")  # test
 
 All text is template-generated from one knowledge base, so the phrasing is repetitive. It is not a substitute for
 real operational documents.
+
+## License
+
+Apache-2.0. Copyright 2026 Sumanth Mandavalli. See `LICENSE` and `NOTICE`.
+
+All text is synthetic, generated from a hand-written knowledge base; none of it is copied from third-party
+publications. Incoterms® is a registered trademark of the International Chamber of Commerce; this dataset
+describes the Incoterms 2020 rules in its own words and is not affiliated with or endorsed by the ICC.

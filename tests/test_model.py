@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """The from-scratch GPT: shapes, save/load round trip, generation stops at the stop token."""
 
 import os

@@ -166,6 +166,8 @@ port-logistics-slm/
 ├── scripts/
 │   ├── publish_hf.py            publish dataset + models to the Hugging Face Hub
 │   └── hf/                      model/dataset cards and standalone inference.py for the Hub repos
+├── licenses/                    third-party licenses (Qwen2.5)
+├── NOTICE  LICENSE              copyright, attributions, Apache-2.0
 ├── docs/
 │   ├── MODEL_BUILDING.md        how every model was built, and why
 │   ├── DATASET.md               data generation, files and formats
@@ -219,4 +221,12 @@ Publish to Hugging Face after retraining (needs `hf auth login`):
 
 ## License
 
-Code: [Apache-2.0](LICENSE). The base model Qwen2.5-0.5B-Instruct is also Apache-2.0.
+Copyright 2026 Sumanth Mandavalli. Code, data and model weights are released under the
+[Apache License 2.0](LICENSE); see [NOTICE](NOTICE) for attributions.
+
+* The LoRA models build on [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct),
+  Copyright 2024 Alibaba Cloud, Apache-2.0 ([licenses/Qwen2.5-LICENSE.txt](licenses/Qwen2.5-LICENSE.txt)).
+* The dataset is synthetic, generated from a hand-written knowledge base; it contains no text copied from
+  third-party publications.
+* Incoterms® is a registered trademark of the International Chamber of Commerce. This project is not affiliated
+  with or endorsed by the ICC.

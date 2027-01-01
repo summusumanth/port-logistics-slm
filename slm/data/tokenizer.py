@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Byte-level BPE tokenizer for the from-scratch model, the chat format, and corpus encoding.
 
 Chat format used in finetuning and in the chat-formatted pretraining documents:

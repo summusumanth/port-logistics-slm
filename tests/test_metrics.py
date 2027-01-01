@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """The grading code decides every number in the results table, so it gets tested first."""
 
 from slm.evaluation.metrics import contrast_correct, fact_correct, grade_generations, rouge_l, summarize

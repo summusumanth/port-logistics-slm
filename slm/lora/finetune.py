@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """LoRA finetuning of an open pretrained model (default Qwen2.5-0.5B-Instruct) on the v2 domain data.
 
 The recipe matches the from-scratch v2 model so the results are comparable:

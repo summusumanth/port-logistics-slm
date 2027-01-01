@@ -90,3 +90,12 @@ Definitions are on [GitHub]({github}/blob/main/docs/EVALUATION.md).
 * It still confuses closely related concepts: demurrage vs detention, DPU vs DDP, despatch vs demurrage.
 * Answers are short by design; asked for an email it writes a two-line note.
 * Trained on synthetic, template-generated text. Don't rely on it for operational or legal decisions.
+
+## License
+
+Apache-2.0. Copyright 2026 Sumanth Mandavalli. See `LICENSE` and `NOTICE`.
+
+This adapter is trained on [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct)
+(Copyright 2024 Alibaba Cloud, Apache-2.0), and the tokenizer files in this repo come from it; its license is in
+`LICENSE-Qwen2.5.txt`. Incoterms® is a registered trademark of the International Chamber of Commerce; this model is
+not affiliated with or endorsed by the ICC.

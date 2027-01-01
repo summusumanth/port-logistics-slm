@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """End-to-end pipeline for the logistics & port-industry language models.
 
 Stages (run in this order):

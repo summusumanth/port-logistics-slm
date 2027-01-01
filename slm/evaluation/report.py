@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Combine artifacts/results/*.json into a comparison table and plot the training curves.
 
 Outputs:

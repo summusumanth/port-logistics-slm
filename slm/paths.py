@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Project paths.
 
 Each pipeline version (set with the SLM_RUN environment variable: v1, v2, ...) keeps its own

@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Inference for the from-scratch GPT.
 
 Uses the local checkpoint (artifacts/<version>/finetuned.pt) if it exists, otherwise downloads the published one

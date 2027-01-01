@@ -1,3 +1,6 @@
+# Copyright 2026 Sumanth Mandavalli
+# SPDX-License-Identifier: Apache-2.0
+
 """Evaluate a Hugging Face model, optionally with a LoRA adapter, on the SAME eval sets and metrics
 as slm.evaluation.evaluate, so it lands in the same comparison table. Can also just answer questions.
 
