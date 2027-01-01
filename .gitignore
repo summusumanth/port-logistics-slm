@@ -1,0 +1,20 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+.vscode/
+.idea/
+
+# large or generated: published on the Hugging Face Hub instead (see README)
+models/
+data/processed/
+artifacts/*
+!artifacts/results/
+!artifacts/report.md
+!artifacts/training_curves.png
+
+# local secrets
+.env
+*.local.json

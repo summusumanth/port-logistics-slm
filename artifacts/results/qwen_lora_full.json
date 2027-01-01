@@ -1,0 +1,53 @@
+{
+ "name": "qwen_lora_full",
+ "base": "models/Qwen2.5-0.5B-Instruct",
+ "adapter": "artifacts/lora_full/adapter",
+ "format": "hf-chat",
+ "perplexity_val": 2.851,
+ "bits_per_char_val": 0.3072,
+ "mc_accuracy": {
+  "all/all": 0.988,
+  "all/definition": 1.0,
+  "all/fact": 0.9388,
+  "all/term": 1.0,
+  "seen/all": 0.9883,
+  "seen/definition": 1.0,
+  "seen/fact": 0.9425,
+  "seen/term": 1.0,
+  "unseen/all": 0.9859,
+  "unseen/definition": 1.0,
+  "unseen/fact": 0.9091,
+  "unseen/term": 1.0
+ },
+ "gen_pass_rate": {
+  "all/all": 0.9842,
+  "all/definition": 0.9983,
+  "all/fact": 0.898,
+  "seen/all": 0.9849,
+  "seen/definition": 0.998,
+  "seen/fact": 0.908,
+  "unseen/all": 0.9802,
+  "unseen/definition": 1.0,
+  "unseen/fact": 0.8182
+ },
+ "gen_score": {
+  "all/all": 0.9833,
+  "all/definition": 0.9973,
+  "all/fact": 0.898,
+  "seen/all": 0.9848,
+  "seen/definition": 0.9979,
+  "seen/fact": 0.908,
+  "unseen/all": 0.9745,
+  "unseen/definition": 0.9936,
+  "unseen/fact": 0.8182
+ },
+ "contrast_probes": {
+  "COARRI/CODECO": 1.0,
+  "DPU/DDP": 0.6667,
+  "acronyms": 0.6667,
+  "all": 0.625,
+  "demurrage/despatch": 0.5,
+  "demurrage/detention": 0.5,
+  "odd/even bays": 0.5
+ }
+}

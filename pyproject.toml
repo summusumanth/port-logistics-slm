@@ -1,0 +1,28 @@
+[project]
+name = "port-logistics-slm"
+version = "1.0.0"
+description = "Small language models for logistics and port-industry Q&A: from-scratch GPT and LoRA on Qwen2.5-0.5B"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+readme = "README.md"
+
+[project.urls]
+Repository = "https://github.com/summusumanth/port-logistics-slm"
+Dataset = "https://huggingface.co/datasets/sumanthmandavalli/port-logistics-qa"
+"LoRA model" = "https://huggingface.co/sumanthmandavalli/port-logistics-qwen2.5-0.5b-lora"
+"GPT model" = "https://huggingface.co/sumanthmandavalli/port-logistics-gpt-28m"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = [".venv", "models", "artifacts", "data/processed"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "E741", "B905"]  # long template strings in the knowledge base; zip() without strict=
+
+[tool.ruff.lint.isort]
+known-first-party = ["slm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

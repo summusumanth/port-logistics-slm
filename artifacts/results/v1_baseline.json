@@ -1,0 +1,44 @@
+{
+ "name": "v1_baseline",
+ "ckpt": "../artifacts/v1/finetuned.pt",
+ "format": "chat",
+ "stage": "sft",
+ "perplexity_val": 14.075,
+ "bits_per_char_val": 0.7739,
+ "mc_accuracy": {
+  "all/all": 0.8514,
+  "all/definition": 1.0,
+  "all/fact": 0.3163,
+  "all/term": 0.965,
+  "seen/all": 0.8618,
+  "seen/definition": 1.0,
+  "seen/fact": 0.3333,
+  "seen/term": 0.9941,
+  "unseen/all": 0.7887,
+  "unseen/definition": 1.0,
+  "unseen/fact": 0.1818,
+  "unseen/term": 0.8
+ },
+ "gen_pass_rate": {
+  "all/all": 0.8252,
+  "all/definition": 0.9033,
+  "all/fact": 0.3469,
+  "seen/all": 0.9045,
+  "seen/definition": 0.9961,
+  "seen/fact": 0.3678,
+  "unseen/all": 0.3564,
+  "unseen/definition": 0.3778,
+  "unseen/fact": 0.1818
+ },
+ "gen_score": {
+  "all/all": 0.8424,
+  "all/definition": 0.9233,
+  "all/fact": 0.3469,
+  "seen/all": 0.9052,
+  "seen/definition": 0.9969,
+  "seen/fact": 0.3678,
+  "unseen/all": 0.471,
+  "unseen/definition": 0.5063,
+  "unseen/fact": 0.1818
+ }
+}

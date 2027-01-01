@@ -1,0 +1,54 @@
+{
+ "name": "qwen_lora_v3",
+ "base": "models/Qwen2.5-0.5B-Instruct",
+ "adapter": "artifacts/lora_v3/adapter",
+ "format": "hf-chat",
+ "contrast_probes": {
+  "COARRI/CODECO": 1.0,
+  "DPU/DDP": 0.6667,
+  "acronyms": 1.0,
+  "all": 0.75,
+  "demurrage/despatch": 0.5,
+  "demurrage/detention": 0.75,
+  "odd/even bays": 0.5
+ },
+ "perplexity_val": 2.649,
+ "bits_per_char_val": 0.2857,
+ "mc_accuracy": {
+  "all/all": 0.9779,
+  "all/definition": 1.0,
+  "all/fact": 0.8878,
+  "all/term": 1.0,
+  "seen/all": 0.9789,
+  "seen/definition": 1.0,
+  "seen/fact": 0.8966,
+  "seen/term": 1.0,
+  "unseen/all": 0.9718,
+  "unseen/definition": 1.0,
+  "unseen/fact": 0.8182,
+  "unseen/term": 1.0
+ },
+ "gen_pass_rate": {
+  "all/all": 0.9628,
+  "all/definition": 0.9883,
+  "all/fact": 0.8061,
+  "seen/all": 0.9631,
+  "seen/definition": 0.9863,
+  "seen/fact": 0.8276,
+  "unseen/all": 0.9604,
+  "unseen/definition": 1.0,
+  "unseen/fact": 0.6364
+ },
+ "gen_score": {
+  "all/all": 0.9627,
+  "all/definition": 0.9882,
+  "all/fact": 0.8061,
+  "seen/all": 0.9636,
+  "seen/definition": 0.9868,
+  "seen/fact": 0.8276,
+  "unseen/all": 0.9575,
+  "unseen/definition": 0.9967,
+  "unseen/fact": 0.6364
+ },
+ "note": "attempt 2: reason-first, both option orders, 3x weight; epoch-2 checkpoint (epoch 3 hit CUDA OOM)"
+}

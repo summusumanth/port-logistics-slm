@@ -1,0 +1,44 @@
+{
+ "name": "v2_pretrained",
+ "ckpt": "../artifacts/v2/pretrained.pt",
+ "format": "qa",
+ "stage": "pretrain",
+ "perplexity_val": 10.676,
+ "bits_per_char_val": 0.688,
+ "mc_accuracy": {
+  "all/all": 0.7048,
+  "all/definition": 1.0,
+  "all/fact": 0.5612,
+  "all/term": 0.48,
+  "seen/all": 0.7026,
+  "seen/definition": 1.0,
+  "seen/fact": 0.5747,
+  "seen/term": 0.4706,
+  "unseen/all": 0.7183,
+  "unseen/definition": 1.0,
+  "unseen/fact": 0.4545,
+  "unseen/term": 0.5333
+ },
+ "gen_pass_rate": {
+  "all/all": 0.8596,
+  "all/definition": 0.9317,
+  "all/fact": 0.4184,
+  "seen/all": 0.8576,
+  "seen/definition": 0.9314,
+  "seen/fact": 0.4253,
+  "unseen/all": 0.8713,
+  "unseen/definition": 0.9333,
+  "unseen/fact": 0.3636
+ },
+ "gen_score": {
+  "all/all": 0.8727,
+  "all/definition": 0.947,
+  "all/fact": 0.4184,
+  "seen/all": 0.8713,
+  "seen/definition": 0.9474,
+  "seen/fact": 0.4253,
+  "unseen/all": 0.8811,
+  "unseen/definition": 0.9444,
+  "unseen/fact": 0.3636
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "name": "qwen_lora_v3a",
+ "base": "models/Qwen2.5-0.5B-Instruct",
+ "adapter": "artifacts/lora_v3a/adapter",
+ "format": "hf-chat",
+ "contrast_probes": {
+  "COARRI/CODECO": 1.0,
+  "DPU/DDP": 1.0,
+  "acronyms": 0.6667,
+  "all": 0.6875,
+  "demurrage/despatch": 0.5,
+  "demurrage/detention": 0.5,
+  "odd/even bays": 0.5
+ },
+ "perplexity_val": 2.721,
+ "bits_per_char_val": 0.2935,
+ "mc_accuracy": {
+  "all/all": 0.9859,
+  "all/definition": 1.0,
+  "all/fact": 0.9286,
+  "all/term": 1.0,
+  "seen/all": 0.9859,
+  "seen/definition": 1.0,
+  "seen/fact": 0.931,
+  "seen/term": 1.0,
+  "unseen/all": 0.9859,
+  "unseen/definition": 1.0,
+  "unseen/fact": 0.9091,
+  "unseen/term": 1.0
+ },
+ "gen_pass_rate": {
+  "all/all": 0.9728,
+  "all/definition": 0.99,
+  "all/fact": 0.8673,
+  "seen/all": 0.9749,
+  "seen/definition": 0.9902,
+  "seen/fact": 0.8851,
+  "unseen/all": 0.9604,
+  "unseen/definition": 0.9889,
+  "unseen/fact": 0.7273
+ },
+ "gen_score": {
+  "all/all": 0.9748,
+  "all/definition": 0.9924,
+  "all/fact": 0.8673,
+  "seen/all": 0.9768,
+  "seen/definition": 0.9925,
+  "seen/fact": 0.8851,
+  "unseen/all": 0.963,
+  "unseen/definition": 0.9918,
+  "unseen/fact": 0.7273
+ },
+ "note": "attempt 1: answer-first contrast pairs, weight 1 (superseded by v3)"
+}

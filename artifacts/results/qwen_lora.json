@@ -1,0 +1,44 @@
+{
+ "name": "qwen_lora",
+ "base": "models/Qwen2.5-0.5B-Instruct",
+ "adapter": "../artifacts/lora/adapter",
+ "format": "hf-chat",
+ "perplexity_val": 2.82,
+ "bits_per_char_val": 0.304,
+ "mc_accuracy": {
+  "all/all": 0.9779,
+  "all/definition": 1.0,
+  "all/fact": 0.9184,
+  "all/term": 0.985,
+  "seen/all": 0.9883,
+  "seen/definition": 1.0,
+  "seen/fact": 0.9425,
+  "seen/term": 1.0,
+  "unseen/all": 0.9155,
+  "unseen/definition": 1.0,
+  "unseen/fact": 0.7273,
+  "unseen/term": 0.9
+ },
+ "gen_pass_rate": {
+  "all/all": 0.9642,
+  "all/definition": 0.995,
+  "all/fact": 0.7755,
+  "seen/all": 0.9765,
+  "seen/definition": 0.9961,
+  "seen/fact": 0.8621,
+  "unseen/all": 0.8911,
+  "unseen/definition": 0.9889,
+  "unseen/fact": 0.0909
+ },
+ "gen_score": {
+  "all/all": 0.9648,
+  "all/definition": 0.9958,
+  "all/fact": 0.7755,
+  "seen/all": 0.9774,
+  "seen/definition": 0.997,
+  "seen/fact": 0.8621,
+  "unseen/all": 0.8909,
+  "unseen/definition": 0.9886,
+  "unseen/fact": 0.0909
+ }
+}

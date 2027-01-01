@@ -1,0 +1,44 @@
+{
+ "name": "qwen_base_zeroshot",
+ "base": "models/Qwen2.5-0.5B-Instruct",
+ "adapter": null,
+ "format": "hf-chat",
+ "perplexity_val": 14.426,
+ "bits_per_char_val": 0.7827,
+ "mc_accuracy": {
+  "all/all": 0.6245,
+  "all/definition": 0.52,
+  "all/fact": 0.6633,
+  "all/term": 0.71,
+  "seen/all": 0.6183,
+  "seen/definition": 0.4824,
+  "seen/fact": 0.6782,
+  "seen/term": 0.7235,
+  "unseen/all": 0.662,
+  "unseen/definition": 0.7333,
+  "unseen/fact": 0.5455,
+  "unseen/term": 0.6333
+ },
+ "gen_pass_rate": {
+  "all/all": 0.0287,
+  "all/definition": 0.0,
+  "all/fact": 0.2041,
+  "seen/all": 0.0302,
+  "seen/definition": 0.0,
+  "seen/fact": 0.2069,
+  "unseen/all": 0.0198,
+  "unseen/definition": 0.0,
+  "unseen/fact": 0.1818
+ },
+ "gen_score": {
+  "all/all": 0.2008,
+  "all/definition": 0.2003,
+  "all/fact": 0.2041,
+  "seen/all": 0.1982,
+  "seen/definition": 0.1967,
+  "seen/fact": 0.2069,
+  "unseen/all": 0.216,
+  "unseen/definition": 0.2202,
+  "unseen/fact": 0.1818
+ }
+}
