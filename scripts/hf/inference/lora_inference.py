@@ -32,15 +32,25 @@ def _default_adapter() -> str:
     return HERE if os.path.exists(os.path.join(HERE, "adapter_model.safetensors")) else ADAPTER_ID
 
 
+def _variant_dir(adapter: str, variant: str) -> str:
+    """Local folder holding variants/<variant>/ (the tokenizer stays at the repo root)."""
+    if os.path.isdir(adapter):
+        return os.path.join(adapter, "variants", variant)
+    from huggingface_hub import snapshot_download
+
+    root = snapshot_download(adapter, allow_patterns=[f"variants/{variant}/*"])
+    return os.path.join(root, "variants", variant)
+
+
 class PortLogisticsQwen:
     def __init__(self, adapter: str | None = None, base: str = BASE_ID, device=None, variant: str | None = None):
         adapter = adapter or _default_adapter()
-        sub = {"subfolder": f"variants/{variant}"} if variant else {}
+        weights = _variant_dir(adapter, variant) if variant else adapter
         self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
         dtype = torch.bfloat16 if self.device == "cuda" and torch.cuda.is_bf16_supported() else torch.float32
         self.tok = AutoTokenizer.from_pretrained(adapter)
         base_model = AutoModelForCausalLM.from_pretrained(base, torch_dtype=dtype)
-        self.model = PeftModel.from_pretrained(base_model, adapter, **sub).to(self.device).eval()
+        self.model = PeftModel.from_pretrained(base_model, weights).to(self.device).eval()
 
     @torch.no_grad()
     def ask(self, question: str, max_new_tokens: int = 128, temperature: float = 0.0) -> str:
