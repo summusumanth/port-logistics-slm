@@ -43,7 +43,7 @@ Used to train [{owner}/port-logistics-gpt-28m](https://huggingface.co/{owner}/po
 | `v2_full/eval/eval_mc.jsonl` | 498 four-option multiple-choice questions |
 | `v2_full/eval/split.json` | Which terms are held out of finetuning (30 of 200) |
 | `v3_full/` | v2_full plus 72 contrast pairs for easily confused concepts (experimental) |
-| `v1/`, `v2/`, `eval/` | Earlier versions, kept for reproducing the reported results |
+| `v1/`, `v2/`, `eval/` | Earlier versions, kept for reproducing the reported results (`v2/` and `v3_full/` use the `v2_full/` corpus) |
 
 Validation text uses sentence templates never seen in training. The build fails if any eval question appears in
 the finetuning data or the corpus.

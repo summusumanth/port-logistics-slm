@@ -33,6 +33,7 @@ The `--rich`, `--aug` and `--short_first` switches are the v2 fixes described in
 Plain text, documents separated by a blank line: glossary articles, FAQ pages, chat-format Q&A pages and
 narratives. About 33M characters for training. The validation text uses **templates never used in training**, so
 its loss measures generalisation. (`.bin` files are the same text tokenized for the GPT; they aren't published.)
+`v2/`, `v2_full/` and `v3_full/` share one corpus, so on the Hub only `v2_full/` and `v1/` include it.
 
 ```text
 Frequently asked questions about regulation, safety and customs.

@@ -149,8 +149,7 @@ port-logistics-slm/
 │   ├── scratch/                 the from-scratch GPT
 │   │   ├── model.py             decoder-only transformer
 │   │   ├── pretrain.py          next-token pretraining
-│   │   ├── finetune.py          instruction finetuning with replay
-│   │   └── chat.py              ask a local checkpoint
+│   │   └── finetune.py          instruction finetuning with replay
 │   ├── lora/                    LoRA on Qwen2.5-0.5B-Instruct
 │   │   ├── prompting.py         system prompt + chat template, shared by training, eval and inference
 │   │   ├── finetune.py          LoRA training

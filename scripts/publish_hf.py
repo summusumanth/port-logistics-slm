@@ -99,13 +99,14 @@ class Publisher:
     def dataset(self):
         rid, kind = self.repo("dataset")
         self.legal(rid, kind)
-        # .bin files are tokenized copies of the .txt files; v3a_full is a superseded experiment
+        # v2/ and v3_full/ share v2_full's corpus, so only v2_full/ and v1/ carry pretrain_*.txt;
+        # .bin files are tokenized copies of the .txt files
         self.folder(
             rid,
             kind,
             ROOT / "data" / "processed",
-            allow_patterns=["*.jsonl", "*.txt", "*.json"],
-            ignore_patterns=["v3a_full/*"],
+            allow_patterns=["eval/*", "v1/*.jsonl", "v1/*.txt", "v2/*.jsonl", "v2_full/*", "v3_full/*.jsonl"],
+            ignore_patterns=["*.bin"],
         )
         self.put(rid, kind, "README.md", HF / "cards" / "dataset.md")
         return rid
@@ -134,14 +135,16 @@ class Publisher:
     def gpt(self):
         rid, kind = self.repo("gpt")
         self.legal(rid, kind)
+        # finetuned checkpoints only; the pretraining-only checkpoints stay local
         for v in ("v1", "v2"):
-            self.folder(rid, kind, ART / v, v, ignore_patterns=["*_log.json"])
+            self.folder(rid, kind, ART / v, v, allow_patterns=["finetuned.pt", "tokenizer.json", "*.jsonl"])
             for log in (ART / v).glob("*_log.json"):
                 self.put(rid, kind, f"{v}/{log.name}", log)
         for res in (ART / "results").glob("v*.json"):
             self.put(rid, kind, f"results/{res.name}", res)
-        # the code needed to load the checkpoints (inference.py imports slm.scratch.model)
-        self.folder(rid, kind, ROOT / "slm", "slm", allow_patterns=["*.py"], ignore_patterns=["*__pycache__*"])
+        # the only code inference.py needs; the full project is on GitHub
+        for f in ("slm/__init__.py", "slm/scratch/__init__.py", "slm/scratch/model.py"):
+            self.put(rid, kind, f, (ROOT / f).read_bytes())
         self.put(rid, kind, "training_curves.png", ART / "training_curves.png")
         self.put(rid, kind, "inference.py", HF / "inference" / "gpt_inference.py")
         self.put(rid, kind, "requirements.txt", "torch\ntokenizers\nhuggingface_hub\n")

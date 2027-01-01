@@ -12,7 +12,7 @@ A small GPT (8 layers, 8 heads, 512 dimensions, 256-token context, ~28M paramete
 port, shipping and logistics questions. It was trained on
 [{owner}/port-logistics-qa](https://huggingface.co/datasets/{owner}/port-logistics-qa).
 
-These are PyTorch checkpoints, not a `transformers` model. The code to load and run them is in `slm/`.
+These are PyTorch checkpoints, not a `transformers` model. `inference.py` and `slm/scratch/model.py` load and run them.
 
 * Code, training pipeline and full write-up: **[GitHub]({github})**
 * Sibling LoRA model (more accurate): [{owner}/port-logistics-qwen2.5-0.5b-lora](https://huggingface.co/{owner}/port-logistics-qwen2.5-0.5b-lora)
@@ -22,11 +22,10 @@ These are PyTorch checkpoints, not a `transformers` model. The code to load and 
 | Path | What it is |
 |---|---|
 | `v2/finetuned.pt` | **Recommended.** v2 model after instruction finetuning |
-| `v2/pretrained.pt` | v2 model after pretraining only |
 | `v2/tokenizer.json` | Byte-level BPE tokenizer (4,778 tokens) with chat tokens `<|user|> <|assistant|> <|end|>` |
 | `v1/` | First version, kept for comparison |
 | `inference.py` | Load a checkpoint and ask questions |
-| `slm/` | Model, training and evaluation code |
+| `slm/scratch/model.py` | The model code `inference.py` loads; training code is on [GitHub]({github}) |
 | `results/` | Metrics per model |
 
 ## Usage

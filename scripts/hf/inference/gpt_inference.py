@@ -72,13 +72,12 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("-q", "--question", action="append", help="question to ask (repeatable)")
     ap.add_argument("--version", default="v2", choices=["v1", "v2"])
-    ap.add_argument("--checkpoint", default="finetuned.pt", choices=["finetuned.pt", "pretrained.pt"])
     ap.add_argument("--temperature", type=float, default=0.0, help="0 = greedy")
     ap.add_argument("--max-new-tokens", type=int, default=96)
     ap.add_argument("--repo-id", default=REPO_ID)
     args = ap.parse_args()
 
-    bot = PortLogisticsGPT(args.version, args.checkpoint, args.repo_id)
+    bot = PortLogisticsGPT(args.version, repo_id=args.repo_id)
     if args.question:
         for q in args.question:
             print(f"Q: {q}\nA: {bot.ask(q, args.max_new_tokens, args.temperature)}\n")

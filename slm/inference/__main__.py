@@ -25,7 +25,12 @@ def main():
     ap.add_argument("--temperature", type=float, default=0.0, help="0 = greedy")
     ap.add_argument("--max-new-tokens", type=int, default=None)
     ap.add_argument("--version", default="v2", choices=["v1", "v2"], help="gpt: which version")
-    ap.add_argument("--checkpoint", default="finetuned.pt", choices=["finetuned.pt", "pretrained.pt"], help="gpt")
+    ap.add_argument(
+        "--checkpoint",
+        default="finetuned.pt",
+        choices=["finetuned.pt", "pretrained.pt"],
+        help="gpt; pretrained.pt only if trained locally",
+    )
     ap.add_argument("--adapter", help="lora: adapter folder or Hub id")
     ap.add_argument("--base", help="lora: base model folder or Hub id")
     ap.add_argument("--merge-to", metavar="DIR", help="lora: save the merged model to DIR and exit")
